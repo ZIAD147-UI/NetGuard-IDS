@@ -4,7 +4,7 @@
   "roc_auc": 0.999486,
   "fp_rate": 0.014418,
   "fn_rate": 0.012466,
-  "train_time": 0.22,
+  "train_time": 0.39,
   "n_features": 44,
   "train_rows": 18035,
   "test_rows": 4509
